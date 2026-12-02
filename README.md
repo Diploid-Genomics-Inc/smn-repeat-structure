@@ -1,12 +1,12 @@
 # The SMN region's large-scale repeat structure against the SMN gene sequence (HPRC release 2)
 
 **[Interactive companion page](https://cschin.github.io/smn-repeat-structure/)** ·
-**[Manuscript (PDF)](note/note.pdf)** · [What the study found](#what-the-study-found) ·
-[How this work was done](#how-this-work-was-done) ·
+**[Manuscript (PDF)](note/note.pdf)** · [What the study found](#what-the-study-found) · [Context](#context) ·
 [About this release](#about-this-release)
 
-This repository holds the code, the result tables and the figures behind the manuscript
-*SMN1 lineages on a mirrored repeat* (`note/note.pdf`, built from `note/note.tex` and `note/supplement.tex`).
+In this repository I share a study of the SMN region, the locus behind spinal muscular atrophy, with the code, the
+result tables and the figures behind its manuscript, *SMN1 lineages on a mirrored repeat* (`note/note.pdf`, built
+from `note/note.tex` and `note/supplement.tex`). I share it because the results are scientifically interesting.
 
 The study reads the SMN region whole in the resolved haplotype assemblies of HPRC release 2, decomposes each
 haplotype's window into large repeat units, and compares that structure with the sequence of the SMN copies.
@@ -40,136 +40,106 @@ Across the 438 haplotypes that hold the SMN region on one contig, four findings 
 The manuscript gives the evidence and its limits; the
 [interactive page](https://cschin.github.io/smn-repeat-structure/) lets readers explore the structures directly.
 
-## How this work was done
+## Context
 
-These results come from research and development on AI assistant tools for genomics and pangenomics. At the SMN
-locus, that work turned up findings whose interest goes beyond commercial application: scientific results worth
-sharing with the genomics and pangenome research community. The study also shows how one part of PANGEA can be used
-to make such a discovery efficiently: the principal-bundle decomposition that PANGEA inherits from its predecessor,
-the PanGenome Research Tool Kit (PGR-TK; Chin et al. 2023, *Nat Methods*,
-[doi:10.1038/s41592-023-01914-y](https://doi.org/10.1038/s41592-023-01914-y)). The first pass took one day and the
-refinement two weeks; the work continues (see "Limitations and work in progress" under
+Our mission at Diploid Genomics Inc.:
+
+> **The future of precision medicine**
+>
+> Combining telomere-to-telomere phased diploid genome sequencing, advanced imaging, and clinical data into an
+> AI-driven unified patient profile, transforming how early stage disease is predicted, detected, and treated.
+
+To fulfill that mission, we are building efficient tools for analyzing genomes against a pangenome. They are built on
+PANGEA, the successor to the PanGenome Research Tool Kit (PGR-TK; Chin et al. 2023, *Nat Methods*,
+[doi:10.1038/s41592-023-01914-y](https://doi.org/10.1038/s41592-023-01914-y)). We share this study for two reasons:
+it is scientifically interesting in its own right, and it is a showcase for PANGEA. Its repeat units come from
+PANGEA's principal-bundle decomposition, which PANGEA inherits from PGR-TK. I did the first pass in one day and the
+refinement in two weeks; the work continues (see "Limitations and work in progress" under
 [About this release](#about-this-release)).
 
-**From a viewer to an agent.** The first tool was PANGEA Vista, a desktop viewer for analyzing one person's diploid
-genome alongside a pangenome. With the same principal-bundle decomposition, it lays the sample's two haplotypes
-against GRCh38 and the HPRC assemblies and moves between bundle, distance, dotplot and graph views of a region in
-seconds. That makes a locus like SMN quick to look at, but the looking is still done by hand, one region and one
-question at a time, and an interesting pattern can be missed simply because no one thought to look for it.
+The SMN region has a personal pull for me. As a developer of genome assemblers, I knew it as a region that was hard
+to assemble, and I have long wanted to know its repeat structure, all the more because it holds *SMN1*, a medically
+important gene. I believe that understanding the structure can lead to a new view of how we analyze these genes and
+the structural variation in complicated repeats at the population level.
 
-A pangenome graph of the region shows the same problem more clearly. It is intriguing to look at, but it is hard to
-summarize what it shows: to find the center of every palindrome, the axis about which the region mirrors itself, a
-person has to trace each haplotype through the graph by eye, and that is not a trivial task.
-
-<p align="center">
-  <a href="https://cschin.github.io/smn-repeat-structure/media/vista_session.mp4"><img src="docs/media/vista_session.png" width="50%" alt="PANGEA Vista showing a diploid genome against the HPRC haplotypes at the SMN region"></a>
-  <a href="https://cschin.github.io/smn-repeat-structure/media/graph_trace.mp4"><img src="docs/media/graph_trace.png" width="34%" alt="One haplotype traced through a pangenome graph of the SMN region"></a><br>
-  <sub>Left: PANGEA Vista at the SMN region, with a personal diploid genome (sample hap1 and hap2) against GRCh38 and
-  the HPRC release-2 assemblies, in the bundle, distance, dotplot and graph views
-  (<a href="https://cschin.github.io/smn-repeat-structure/media/vista_session.mp4">39-second recording</a>).
-  Right: one haplotype (HG01099, maternal) traced through a pangenome graph of the region; the slider moves along the
-  haplotype, and the tracks below show where the walk is among the arm elements, the bundles, the repeat units and
-  the SMN copies (<a href="https://cschin.github.io/smn-repeat-structure/media/graph_trace.mp4">24-second recording</a>).</sub>
-</p>
-
-PANGEA Strata (Research Intelligence Development Environment) is the next step: a research workbench the author is
-developing, in which an AI agent carries more of the analysis while every step stays on record and open to checking.
-This study was carried out with an AI agent (Claude, Anthropic) working in Strata. In the words of its design
-documents, Strata rests on four ideas:
-
-- **Traceable.** "Every step leaves a record the scientist can check: what was asked, what the model answered, which
-  code ran where and on what, which files each command changed, and what a person still has to judge."
-- **Reproducible.** "Confidence comes from checks and a record, not from the model: every number computed from the
-  data by code, never typed in by the AI, and traceable back to the data; every citation checked; every analysis
-  re-runnable; every claim open to a second look."
-- **The human takes final responsibility.** "The researcher keeps the questions, the interpretation, and the
-  decisions on what to believe and publish. The agent runs, checks, packages and drafts; by default it proposes and
-  asks before acting."
-- **Tools for checking and review, to catch the AI's mistakes.** For a researcher without long experience of software
-  and of how AI agents behave, "the risk is not a tool that fails visibly; it is a plausible result with errors they
-  cannot see." So the workbench checks the project's files after each step, has the work read by a reviewer that sees
-  only the finished document, and keeps a list of what a person must judge, each item marked by whoever checked it.
-
-This repository comes from an AI-assisted research session in Strata and was built by Strata's package and release
-modules. It follows the same practice: every number the manuscript states is computed by `scripts/40_numbers.py` and
-checked by an assertion, `note/numbers.json` records the code and the files behind each number, `results/ledger.tsv`
-records what each result file supports, and `scripts/run_all.sh` reruns the whole analysis from the original data.
+Even with PGR-TK, the region can be tedious and puzzling to analyze. A pangenome graph of it is hard to read by eye:
+finding the center of every palindrome, the axis about which the region mirrors itself, means tracing each haplotype
+through the graph. With the help of an AI agent (Claude, Anthropic) in PANGEA Strata, our research environment for
+AI-assisted analysis, we now have a clearer picture of the structure. The study describes every haplotype
+systematically, and every number in the manuscript is computed from the data by code. The recordings below show the
+region in PANGEA's tools.
 
 <p align="center">
-  <a href="https://cschin.github.io/smn-repeat-structure/media/strata_session.mp4"><img src="docs/media/strata_session.png" width="50%" alt="PANGEA Strata replaying this study's session"></a><br>
-  <sub>PANGEA Strata replaying this study's session: the conversation with the agent, the project's files,
-  references and manuscript, and what a person still has to judge.
-  <a href="https://cschin.github.io/smn-repeat-structure/media/strata_session.mp4">Watch the 78-second screen recording.</a></sub>
+  <a href="https://cschin.github.io/smn-repeat-structure/media/vista_session.mp4"><img src="docs/media/vista_session.png" width="35%" alt="PANGEA Vista showing a diploid genome against the HPRC haplotypes at the SMN region"></a>
+  <a href="https://cschin.github.io/smn-repeat-structure/media/graph_trace.mp4"><img src="docs/media/graph_trace.png" width="24%" alt="One haplotype traced through a pangenome graph of the SMN region"></a>
+  <a href="https://cschin.github.io/smn-repeat-structure/media/strata_session.mp4"><img src="docs/media/strata_session.png" width="34%" alt="PANGEA Strata replaying this study's session"></a><br>
+  <sub>Left: the SMN region in PANGEA Vista, a personal diploid genome against GRCh38 and the HPRC release-2
+  assemblies (<a href="https://cschin.github.io/smn-repeat-structure/media/vista_session.mp4">39-second recording</a>). Middle: one haplotype (HG01099,
+  maternal) traced through a pangenome graph of the region
+  (<a href="https://cschin.github.io/smn-repeat-structure/media/graph_trace.mp4">24-second recording</a>). Right: PANGEA Strata replaying this study's
+  session (<a href="https://cschin.github.io/smn-repeat-structure/media/strata_session.mp4">78-second recording</a>).</sub>
 </p>
-
-PANGEA Vista and PANGEA Strata are the property of Diploid Genomics Inc. and are not publicly released at present.
-Limited access for reviewers or collaborators may be possible; ask through the repository's
-[issues](https://github.com/cschin/smn-repeat-structure/issues).
 
 ## About this release
 
-This work was carried out by Chen-Shan Chin as an employee of Diploid Genomics Inc. Chen-Shan Chin checked with the
-company's officers before releasing it. The company is not responsible for the scientific content; Chen-Shan Chin
-takes full responsibility for it.
+I carried out this work as an employee of Diploid Genomics Inc. and checked with the company's officers before
+releasing it. The company is not responsible for the scientific content; I take full responsibility for it.
 
-**Why it is posted here rather than on a preprint server.** The manuscript was submitted to bioRxiv, which declined
-to post it. Asked about the decision, bioRxiv replied:
+**Why I post it here rather than on a preprint server.** I submitted the manuscript to bioRxiv, which declined to
+post it. When I asked about the decision, bioRxiv replied:
 
 > This is an evolving policy landscape. We now require researchers to be affiliated with an organization that can
 > provide ethical oversight of research activities and ensure accountability in the event that ethical issues around
 > the research or author behavior emerge. In the absence of a verifiable affiliation we cannot consider your
 > submission.
 
-After the author explained their current affiliation, bioRxiv wrote:
+After I explained my current affiliation, bioRxiv wrote:
 
 > We would first like to emphasize that this decision was not in any way a reflection of the quality of your
 > submission or the degree of its usefulness to the community; rather, it was simply because as a non-profit
 > preprint server, we do not have the resources to perform extensive content verification beyond our standard
 > screening procedures.
 
-It is not clear which of the two is the reason. Further queries received no reply, possibly because bioRxiv is short
-of staff, as its second reply suggests. The results are therefore shared here, with the code that produces them, for
+It is not clear to me which of the two is the reason. My further queries received no reply, possibly because bioRxiv
+is short of staff, as its second reply suggests. So I share the results here, with the code that produces them, for
 anyone interested in the science. The manuscript has not been peer reviewed, and the results are for research use,
 not for clinical decisions.
 
-**Why release it anyway.** Vista and Strata were built so that work like this can be done quickly and still be
-checked. Vista makes a region quick to look at; Strata lets an agent take the analysis further while keeping a record
-of every step.
+**Why share it.** The results are scientifically interesting. They describe, haplotype by haplotype, how a medically
+important region is built, tie that structure to the sequence of the SMN copies, and make the region a case for
+studying how complex repeats evolve. I share them so that others can read, test and build on them.
 
-This repository carries that record forward: the code, the source of every input, and, for each number in the
-manuscript, the code and files it came from.
+The repository holds what is needed to check them: the code, the source of every input, and, for each number in the
+manuscript, the code and files it came from. bioRxiv's second reply mentions content verification. By releasing the
+work this way, I open that verification to anyone, citizen scientists included: a reader does not have to take the
+results on trust, and can rerun them, check them, and see how each one was reached.
 
-bioRxiv's second reply mentions content verification. With the work released this way, that verification is open to
-anyone, citizen scientists included: a reader does not have to take the results on trust, and can rerun them, check
-them, and see how each one was reached.
-
-**More than a PDF.** Releasing on GitHub also lets the work carry more than a preprint server holds:
+**More than a PDF.** Releasing on GitHub also lets me include more than a preprint server can hold:
 
 - **One package.** The manuscript, the code that computes every number in it, and the result tables and figures stay
   together, versioned and checksummed, so the text and the code behind it stay in step.
 - **Material a PDF cannot hold.** An interactive page,
   [cschin.github.io/smn-repeat-structure](https://cschin.github.io/smn-repeat-structure/), lets readers explore the
   main results for themselves, which makes the technical detail of the manuscript easier to follow; the screen
-  recordings above show the tools at work.
+  recordings above show the region as it is explored.
 - **Collaboration.** Anyone can point out an error, ask a question or propose a change through the repository's
   [issues](https://github.com/cschin/smn-repeat-structure/issues), or build on the code and the data; every change
-  stays on record. Corrections and collaborations are welcome.
+  stays on record. I welcome corrections and collaborations.
 
-**Limitations and work in progress.** Like any study, this one has limitations, and the manuscript sets them out in
-its Limitations section. The work also continues: a more rigorous manuscript and further analysis are under way, for
-example cross-checking the lineages and their history against other evolutionary models.
+**Limitations and work in progress.** Like any study, this one has limitations, and I set them out in the
+manuscript's Limitations section. I am also continuing the work: a more rigorous manuscript and further analysis are
+under way, for example cross-checking the lineages and their history against other evolutionary models.
 
 Some limits come from resources and from the data the study builds on. For example:
 
-- the author does not have the people to check that every assembly is correct, and relies on the HPRC assemblies as
-  released;
+- I do not have the people to check that every assembly is correct, and I rely on the HPRC assemblies as released;
 - the study reads assembled bases only, so no read confirms a copy, its order or its orientation.
 
-An error in sources like these would carry into the results. But every step from the data to the results is described
-and documented, so such an error can be traced to where it entered and checked.
+An error in sources like these would carry into the results. But I have described and documented every step from the
+data to the results, so such an error can be traced to where it entered and checked.
 
-Within those limits, the author believes the results are not trivial and are of interest to the wider scientific
-community, so they are released here, in the open, for that community to read and test.
+Within those limits, I believe the results are not trivial and are of interest to the wider scientific community, so
+I release them here, in the open, for that community to read and test.
 
 ## License and citation
 
@@ -216,7 +186,7 @@ python3 scripts/41_provenance.py  # rewrites the provenance table and figure
 `40_numbers.py` recomputes every number the manuscript states and asserts the claims it makes in words; it stops at
 the first disagreement. Three of its inputs are not in this package, being large and derived: the copy alignment and
 the alignment with the ape outgroups (`results/sv/copies.aln.fa`, `copies_with_outgroups.aln.fa`, steps `02` and
-`03`) and the GRCh38 window (step `00`). Make those three first, or ask the author for them.
+`03`) and the GRCh38 window (step `00`). Make those three first, or ask me for them.
 
 Of the 68 steps, 33 have every input they read in this package and rerun from it as it stands; the other 35 read data
 that is regenerated (the windows and their decomposition, the copy sequences, the alignments, the structural
