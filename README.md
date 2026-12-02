@@ -1,6 +1,6 @@
 # The SMN region's large-scale repeat structure against the SMN gene sequence (HPRC release 2)
 
-**[Interactive companion page](https://cschin.github.io/smn-repeat-structure/)** ·
+**[Interactive companion page](https://diploid-genomics-inc.github.io/smn-repeat-structure/)** ·
 **[Manuscript (PDF)](note/note.pdf)** · [What the study found](#what-the-study-found) · [Context](#context) ·
 [About this release](#about-this-release)
 
@@ -38,7 +38,7 @@ Across the 438 haplotypes that hold the SMN region on one contig, four findings 
   palindrome may shape the base changes of the genes on its arms, can be put to the data.
 
 The manuscript gives the evidence and its limits; the
-[interactive page](https://cschin.github.io/smn-repeat-structure/) lets readers explore the structures directly.
+[interactive page](https://diploid-genomics-inc.github.io/smn-repeat-structure/) lets readers explore the structures directly.
 
 ## Context
 
@@ -70,14 +70,14 @@ systematically, and every number in the manuscript is computed from the data by 
 region in PANGEA's tools.
 
 <p align="center">
-  <a href="https://cschin.github.io/smn-repeat-structure/media/vista_session.mp4"><img src="docs/media/vista_session.png" width="35%" alt="PANGEA Vista showing a diploid genome against the HPRC haplotypes at the SMN region"></a>
-  <a href="https://cschin.github.io/smn-repeat-structure/media/graph_trace.mp4"><img src="docs/media/graph_trace.png" width="24%" alt="One haplotype traced through a pangenome graph of the SMN region"></a>
-  <a href="https://cschin.github.io/smn-repeat-structure/media/strata_session.mp4"><img src="docs/media/strata_session.png" width="34%" alt="PANGEA Strata replaying this study's session"></a><br>
+  <a href="https://diploid-genomics-inc.github.io/smn-repeat-structure/media/vista_session.mp4"><img src="docs/media/vista_session.png" width="35%" alt="PANGEA Vista showing a diploid genome against the HPRC haplotypes at the SMN region"></a>
+  <a href="https://diploid-genomics-inc.github.io/smn-repeat-structure/media/graph_trace.mp4"><img src="docs/media/graph_trace.png" width="24%" alt="One haplotype traced through a pangenome graph of the SMN region"></a>
+  <a href="https://diploid-genomics-inc.github.io/smn-repeat-structure/media/strata_session.mp4"><img src="docs/media/strata_session.png" width="34%" alt="PANGEA Strata replaying this study's session"></a><br>
   <sub>Left: the SMN region in PANGEA Vista, a personal diploid genome against GRCh38 and the HPRC release-2
-  assemblies (<a href="https://cschin.github.io/smn-repeat-structure/media/vista_session.mp4">39-second recording</a>). Middle: one haplotype (HG01099,
+  assemblies (<a href="https://diploid-genomics-inc.github.io/smn-repeat-structure/media/vista_session.mp4">39-second recording</a>). Middle: one haplotype (HG01099,
   maternal) traced through a pangenome graph of the region
-  (<a href="https://cschin.github.io/smn-repeat-structure/media/graph_trace.mp4">24-second recording</a>). Right: PANGEA Strata replaying this study's
-  session (<a href="https://cschin.github.io/smn-repeat-structure/media/strata_session.mp4">78-second recording</a>).</sub>
+  (<a href="https://diploid-genomics-inc.github.io/smn-repeat-structure/media/graph_trace.mp4">24-second recording</a>). Right: PANGEA Strata replaying this study's
+  session (<a href="https://diploid-genomics-inc.github.io/smn-repeat-structure/media/strata_session.mp4">78-second recording</a>).</sub>
 </p>
 
 ## About this release
@@ -119,11 +119,11 @@ results on trust, and can rerun them, check them, and see how each one was reach
 - **One package.** The manuscript, the code that computes every number in it, and the result tables and figures stay
   together, versioned and checksummed, so the text and the code behind it stay in step.
 - **Material a PDF cannot hold.** An interactive page,
-  [cschin.github.io/smn-repeat-structure](https://cschin.github.io/smn-repeat-structure/), lets readers explore the
-  main results for themselves, which makes the technical detail of the manuscript easier to follow; the screen
-  recordings above show the region as it is explored.
+  [diploid-genomics-inc.github.io/smn-repeat-structure](https://diploid-genomics-inc.github.io/smn-repeat-structure/),
+  lets readers explore the main results for themselves, which makes the technical detail of the manuscript easier to
+  follow; the screen recordings above show the region as it is explored.
 - **Collaboration.** Anyone can point out an error, ask a question or propose a change through the repository's
-  [issues](https://github.com/cschin/smn-repeat-structure/issues), or build on the code and the data; every change
+  [issues](https://github.com/Diploid-Genomics-Inc/smn-repeat-structure/issues), or build on the code and the data; every change
   stays on record. I welcome corrections and collaborations.
 
 **Limitations and work in progress.** Like any study, this one has limitations, and I set them out in the
@@ -143,12 +143,12 @@ I release them here, in the open, for that community to read and test.
 
 ## License and citation
 
-- Repository: https://github.com/cschin/smn-repeat-structure
+- Repository: https://github.com/Diploid-Genomics-Inc/smn-repeat-structure
 - License: the code is under the MIT License; the manuscript, figures, result tables and data are under CC BY-NC 4.0.
   See [LICENSE](LICENSE) for what each covers.
 - Citation: Chin C-S (2026). *SMN1 lineages on a mirrored repeat: the large-scale structure of the SMN region against
   the SMN gene sequence in 438 assembled human haplotypes.* Manuscript, not peer reviewed.
-  https://github.com/cschin/smn-repeat-structure. There is no preprint DOI (see
+  https://github.com/Diploid-Genomics-Inc/smn-repeat-structure. There is no preprint DOI (see
   [About this release](#about-this-release)).
 
 ## Layout
