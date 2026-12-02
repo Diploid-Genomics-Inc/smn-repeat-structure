@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below. The manuscript has not been peer reviewed."
+title: "SMN1 lineages on a mirrored repeat: the large-scale structure of the SMN region against the SMN gene sequence in 438 assembled human haplotypes"
+authors:
+  - family-names: Chin
+    given-names: Chen-Shan
+    affiliation: "Diploid Genomics Inc."
+type: software
+repository-code: "https://github.com/cschin/smn-repeat-structure"
+url: "https://cschin.github.io/smn-repeat-structure/"
+license:
+  - MIT
+  - CC-BY-NC-4.0
+date-released: "2026-12-02"
+keywords:
+  - SMN1
+  - SMN2
+  - spinal muscular atrophy
+  - segmental duplication
+  - pangenome
+  - HPRC

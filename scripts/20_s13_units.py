@@ -14,6 +14,10 @@ O = 'results/sv'
 M = pd.read_csv(f'{O}/ml_cluster_pairs_members.tsv', sep='\t')
 band = M[M.band == 'Three']
 cen = M[M.band == 'Bulk']
+if len(band) == 0:
+    # coarse decomposition (step 00): no S1-3 band exists at this scale (step 19b: bands Two, AB, Bulk). The S1-3
+    # results the supplement reports are the finer scale's, archived by step 37 into results/sv/fine/; nothing to do.
+    print('no S1-3 band at this scale; finer-scale results: results/sv/fine/s13_* (step 37)'); raise SystemExit(0)
 assert len(band) == 33 and len(cen) == 209
 U = pd.read_csv('results/decomp/haplotype_units.tsv', sep='\t').set_index('src')
 fams = sorted({t[0] for u in U.units.dropna() for t in u.split()})

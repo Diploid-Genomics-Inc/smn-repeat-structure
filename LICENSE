@@ -1,6 +1,6 @@
-Licences
+Licenses
 
-This repository is released under two licences.
+This repository is released under two licenses.
 
 1. Code: MIT License (full text below).
    The source code that reproduces the results reported in the manuscript (note/note.tex): every file under
@@ -11,17 +11,17 @@ This repository is released under two licences.
    (CC BY-NC 4.0), https://creativecommons.org/licenses/by-nc/4.0/
    Copyright (c) 2026 Diploid Genomics Inc.
    The manuscript and its sources (note/, apart from make_references.py), the figures (figures/), the result
-   tables (results/, tables/), and the study's own data files (data/hprc_r2_contigs_used.tsv,
-   data/SOURCES.md). You may share and adapt this material for non-commercial purposes, provided you give
-   appropriate credit by citing the manuscript, link to the licence, and indicate if changes were made.
+   tables (results/, tables/), the interactive companion page and its media (docs/), and the study's own data files
+   (data/hprc_r2_contigs_used.tsv, data/SOURCES.md). You may share and adapt this material for non-commercial purposes, provided you give
+   appropriate credit by citing the manuscript, link to the license, and indicate if changes were made.
 
-Neither licence applies to:
+Neither license applies to:
 
-- The PANGEA executables (pangea, agc-rs; version 0.27.0) that steps 00, 01, 01b and 34 call. They are not
+- The PANGEA executables (pangea, agc-rs; version 0.27.0) that the pipeline calls. They are not
   part of this repository, and any copy of them distributed alongside or linked from it is provided under
   separate terms. Their source code is not released with this repository.
 - Other external tools the pipeline calls, such as MAFFT and IQ-TREE 2, and the Python packages listed in
-  requirements.lock, each of which is under its own licence.
+  requirements.lock, each of which is under its own license.
 - The third-party records and transcribed values listed in THIRD_PARTY_NOTICES.md.
 
 -------------------------------------------------------------------------------

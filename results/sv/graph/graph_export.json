@@ -1,0 +1,16 @@
+{
+ "mapg": {
+  "segments": 32108,
+  "links": 62223,
+  "gexf_nodes": 32108,
+  "gexf_edges": 62223,
+  "bundles": 0
+ },
+ "pmapg": {
+  "segments": 5152,
+  "links": 6578,
+  "gexf_nodes": 5152,
+  "gexf_edges": 6578,
+  "bundles": 132
+ }
+}

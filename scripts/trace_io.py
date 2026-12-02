@@ -22,6 +22,7 @@ try:
     runpy.run_path(sys.argv[0], run_name='__main__')
 finally:
     out = 'results/sv/provenance_io.tsv'
+    os.makedirs(os.path.dirname(out), exist_ok=True)
     rows = [l for l in open(out).read().splitlines()[1:] if not l.startswith(step + '\t')] if os.path.exists(out) else []
     rows += [f'{step}\t{p}\t{m}' for p, m in sorted(seen.items()) if p != out]
     with open(out, 'w') as fh: fh.write('step\tpath\tmode\n' + '\n'.join(sorted(rows)) + '\n')

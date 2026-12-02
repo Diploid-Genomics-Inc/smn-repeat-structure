@@ -1,0 +1,64 @@
+event	col0	col1	ncols	grch38	kind	feature	clean	sep	hp	hp_flag	shift_only	B1	B2	A_shares	SMN2_shares	Bminus1	Bminus2	chimp	chimp_base	bonobo	bonobo_base	gorilla	gorilla_base	orangutan	orangutan_base
+1	18	24	7	70923086	indel	upstream flank	False	0.548	10	True	False	ACTTTTT	-------	mixed	B1	other:---TTTT	B1								
+2	156	156	1	70923214	indel	upstream flank	False	0.863	4	True	False	-	A	B1	B1	B2	B2								
+3	322	322	1	70923380	SNV	upstream flank	False	0.863	2	False	False	G	C	B1	B1	B2	B2								
+4	432	432	1	70923490	SNV	upstream flank	False	0.863	2	False	False	G	C	B1	B1	B2	B2								
+5	594	594	1	70923652	SNV	upstream flank	False	0.863	2	False	False	A	G	B1	B1	B2	B2								
+6	978	980	3	70924036	indel	upstream flank	False	0.849	2	False	False	---	AGG	B1	B1	B1	B2								
+7	1070	1070	1	70924128	SNV	upstream flank	False	0.521	1	False	False	A	G	B2	B2	B2	B2								
+8	1073	1073	1	70924130	indel	upstream flank	False	0.808	12	True	False	A	-	B1	B1	B2	B1								
+9	1080	1080	1	70924137	SNV	upstream flank	True	0.986	12	True	False	A	G	B1	B1	B1	B1	B1	A	B2	A	B1	A	?	
+10	1563	1563	1	70924610	indel	upstream flank	False	0.714	1	False	True	-	A	B2	B1	B1	B2								
+11	1571	1571	1	70924611	indel	upstream flank	False	0.69	1	False	True	A	-	B1	B2	B2	B2								
+12	1638	1639	2	70924638	indel	upstream flank	False	0.507	1	False	False	--	CA	B2	B2	B2	B2								
+13	3345	3348	4	70926300	indel	intron 1	False	0.877	3	False	False	----	AATA	B2	mixed	B2	other:-ATA								
+14	4734	4734	1	70927685	SNV	intron 1	True	1.0	3	False	False	A	G	B2	B2	B2	B2	?		?		?		?	
+15	6261	6261	1	70929158	SNV	intron 1	False	0.857	10	True	False	T	C	B2	B2	B1	B2								
+16	6512	6515	4	70929406	indel	intron 1	True	0.929	20	True	False	TTTC	----	B1	B1	B1	B1	B2		B2		B2		B2	
+17	6769	6769	1	70929662	SNV	intron 1	False	0.753	4	True	False	T	C	B2	B2	B2	B2								
+18	8034	8034	1	70930927	SNV	intron 1	True	0.905	2	False	False	A	T	B2	B2	B2	B2	B2	T	B2	T	B2	T	B2	T
+19	8327	8329	3	70931216	indel	intron 1	True	0.932	32	True	False	---	TTT	B1	B1	other:-TT	B1	B1		B1		B2		?	
+20	8339	8339	1	70931225	indel	intron 1	True	1.0	32	True	False	-	T	B1	B1	B1	B2	B1		B1		B1		B2	
+21	8345	8345	1	70931231	SNV	intron 1	True	0.945	32	True	False	G	T	B1	B1	B2	B2	B1	?	B1	?	B1	?	B2	T
+22	8346	8346	1	70931231	indel	intron 1	True	1.0	32	True	False	-	T	B1	B1	B1	B1	B1		B1		B1		B2	
+23	10459	10459	1	70933341	indel	intron 1	False	0.822	1	False	False	-	C	B2	B2	B2	B2								
+24	11873	11873	1	70934752	SNV	intron 1	True	0.976	3	False	False	C	T	B1	B1	B1	B1	B1	C	B1	C	B1	C	B1	C
+25	12635	12635	1	70935496	SNV	intron 1	True	1.0	2	False	False	T	C	B1	B1	B1	B1	B2	T	B1	T	tie	T	B1	T
+26	12913	12913	1	70935773	indel	intron 1	True	0.945	11	True	False	A	-	B2	B2	B2	B2	tie		tie		tie		tie	
+27	12948	12948	1	70935807	SNV	intron 1	True	1.0	2	False	False	T	C	B1	B1	B1	B1	B1	T	B1	T	tie	T	B1	T
+28	13320	13327	8	70936151	indel	intron 1	False	0.685	32	True	False	--------	TTTTTTTT	B1	B1	B1	B1								
+29	13371	13375	5	70936154	indel	intron 1	False	0.877	32	True	False	TTTTT	-----	B2	B2	other:--TTT	B2								
+30	13821	13821	1	70936599	indel	intron 1	True	0.986	16	True	False	-	T	B1	B1	B2	B1	?		?		B1		?	
+31	13838	13838	1	70936614	SNV	intron 1	False	0.89	16	True	False	T	G	B2	B2	B2	B2								
+32	13854	13854	1	70936627	indel	intron 1	True	0.932	20	True	False	T	-	B2	B2	other:G	B2	?		B2		B2		B1	
+33	13864	13864	1	70936637	SNV	intron 1	True	0.959	20	True	False	T	G	B2	B2	B2	B2	B1	T	B1	T	B1	T	B1	T
+34	14333	14333	1	70937106	SNV	intron 1	True	0.959	4	True	False	G	A	B1	B1	B2	B2	?		?		tie	?	?	
+35	15057	15059	3	70937830	indel	intron 1	False	0.643	2	False	False	TTG	---	B1	B1	B1	B1								
+36	17890	17890	1	70940327	SNV	intron 2a	True	1.0	1	False	False	T	G	B1	B1	B1	B1	B1	T	B1	T	B1	T	B1	T
+37	18277	18277	1	70940714	SNV	intron 2a	False	0.863	2	False	False	A	G	B2	B2	B2	B2								
+38	19185	19185	1	70941621	SNV	intron 2b	False	0.836	2	False	False	A	C	B2	B2	B2	B2								
+39	19864	19864	1	70942293	SNV	intron 2b	False	0.836	2	False	False	A	G	B2	B2	B2	B2								
+40	20534	20534	1	70942962	SNV	intron 4	True	0.976	4	True	False	C	T	B2	B2	B1	B2	B2	T	B2	T	B2	T	?	
+41	20602	20602	1	70943030	SNV	intron 4	False	0.644	8	True	False	A	T	B2	B2	B2	B2								
+42	23157	23157	1	70945572	indel	intron 5	True	0.929	1	False	False	-	T	B2	B1	B2	B2	B2		B2		B2		B2	
+43	23162	23162	1	70945573	indel	intron 5	True	0.929	1	False	False	-	G	B2	B1	B2	B2	B2		B2		B2		B2	
+44	23169	23170	2	70945578	indel	intron 5	False	0.836	1	False	False	--	TG	B2	B2	B2	B2								
+45	24130	24130	1	70946526	indel	intron 6	True	0.945	21	True	False	-	T	B2	B2	B2	B2	B1		B2		B2		B1	
+46	24214	24214	1	70946608	SNV	intron 6	True	0.976	2	False	False	C	T	B1	B1	B1	B1	B1	C	B1	C	B1	C	B1	C
+47	24549	24550	2	70946942	indel	intron 6	True	1.0	16	True	False	--	TT	B2	B2	B2	other:T-	B1		B1		B2		tie	
+48	25291	25291	1	70947682	SNV	intron 6	True	1.0	2	False	False	G	A	B2	B1	B2	B2	B1	G	B1	G	B2	A	B1	
+49	25353	25353	1	70947744	SNV	intron 6	False	0.863	2	False	False	A	G	B2	B2	B2	B2								
+50	25924	25924	1	70948315	SNV	intron 6	True	1.0	3	False	False	A	G	B1	B2	B1	B1	B1	A	B1	A	B1	A	B1	A
+51	26114	26114	1	70948503	SNV	intron 6	True	1.0	2	False	False	C	T	B2	B2	B2	B2	B2	T	B2	T	B2	T	B2	T
+52	27555	27555	1	70949939	SNV	intron 6	False	0.863	1	False	False	G	A	B2	B2	B2	B2								
+53	27667	27667	1	70950049	SNV	intron 6	True	0.976	2	False	False	T	C	B1	B2	B1	B1	B2	C	B2	?	B2	C	B2	C
+54	27688	27688	1	70950069	indel	intron 6	False	0.786	13	True	False	A	-	B1	B1	B1	B1								
+55	28863	28863	1	70951020	SNV	intron 6	False	0.786	3	False	False	G	A	B1	B1	B1	B1								
+56	28983	28983	1	70951130	SNV	intron 6	False	0.863	2	False	False	G	A	B2	B2	B2	B2								
+57	29929	29929	1	70952074	SNV	intron 7	False	0.833	3	False	False	G	T	B2	B2	B2	B2								
+58	30501	30502	2	70952645	indel	3'UTR (exon 8)	False	0.877	4	True	False	--	TA	B2	B2	B2	B2								
+59	32273	32273	1	70954415	SNV	downstream flank	True	1.0	2	False	False	C	T	B1	B1	B1	B1	B1	C	B1	C	B1	C	B1	C
+60	32281	32281	1	70954423	SNV	downstream flank	True	0.976	2	False	False	G	A	B1	B1	B1	B1	B1	G	B1	G	B1	G	B1	G
+61	32584	32584	1	70954726	SNV	downstream flank	False	0.849	2	False	False	G	A	neither	neither	B1	B1								
+62	32744	32744	1	70954877	indel	downstream flank	True	0.973	24	True	False	A	-	B2	B2	B2	B2	tie		B1		B1		B1	
+63	32952	32952	1	70955015	indel	downstream flank	False	0.849	1	False	False	-	T	B2	B2	B2	B2								

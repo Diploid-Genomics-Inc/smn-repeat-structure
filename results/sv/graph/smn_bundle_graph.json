@@ -1,0 +1,9 @@
+{
+ "windows": 440,
+ "segments": 36211,
+ "bundle_ids": 25,
+ "oriented_nodes": 45,
+ "edges": 87,
+ "edges_in_ge_10_windows": 60,
+ "self_loops": 4
+}

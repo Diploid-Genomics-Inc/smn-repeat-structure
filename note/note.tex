@@ -27,6 +27,8 @@
 % draft label kept out of the rendered PDF (researcher, 2026-11-20); scripts/42_revision.py still writes the macros
 % \date{Draft, revision \draftrev{} (git \texttt{\draftgit}), \today}
 \date{\today}
+% revision watermark: white text at the foot of every page, invisible on screen and in print, found by text search or copy
+\AddToHook{shipout/background}{\put(1cm,-28.9cm){\textcolor{white}{\tiny revision \draftrev{} (git \draftgit)}}}
 \setlength{\emergencystretch}{2em}
 \begin{document}
 \maketitle
@@ -50,7 +52,8 @@ in particular in African-ancestry populations, where two-copy SMN1 alleles are c
 \end{abstract}
 
 \begin{center}
-\fbox{\parbox{0.9\linewidth}{\centering\textbf{Code and data availability:} \url{https://github.com/Diploid-Genomics-Inc/smn-repeat-structure}}}
+Code and data availability: \url{https://github.com/cschin/smn-repeat-structure}\\
+\texttt{scripts/run\_all.sh} regenerates every table, figure and number from the original data.
 \end{center}
 
 \section{Introduction}\label{m:intro}
@@ -121,7 +124,7 @@ the great-ape outgroups suggest.
 Of the \nHapsAll{} haplotypes of the \nPeopleAll{} HPRC release-2 people, \nHapsRes{} hold the SMN region on one
 contig spanning it end to end (\emph{resolved}, though still subject to assembly error); \nPeopleBoth{} people have both haplotypes resolved. On \gapRes{} resolved haplotypes the contig still holds an assembly gap (a run of N) inside the region: a placeholder of at most \gapSmallMax~bp on \gapSmall, a gap of \gapBigMin--\gapBigMax~kb on \gapBig{} (\gapBigPal{} of these \gapBig{} are among the \elHaps{} haplotypes with the palindrome described below, against \gapRestPal{} of the \gapRestN{} resolved haplotypes without a large gap, Fisher $p=$\,\gapPalP: a large gap can hide the pair); all are kept in the analysis.
 \nHapsResSMNone{} of the resolved haplotypes carry an SMN1 copy and \nHapsResNoSMNone{} carry none; with GRCh38 and CHM13 (the complete telomere-to-telomere reference assembly),
-the \nHapsResSMNone{} make the \mlbHaps{} haplotypes on which structure and sequence are compared (Section~\ref{m:struct}).
+the \nHapsResSMNone{} make the \mlbHaps{} haplotypes on which the SMN1 copies' structure and sequence are compared (Section~\ref{m:struct}; the tests over all copies and over SMN2 copies use their own sets, given there).
 The resolved haplotypes with repeat units also number \palHaps, but they are a different set from the \nHapsResSMNone{} with an SMN1 copy: \nHapsNoUnits{} resolved haplotypes have no
 units and \nHapsResNoSMNone{} have no SMN1 copy, and only \nHapsNoUnitsNoSMNone{} haplotype is in both. Each SMN copy is
 named by its own bases at c.840 (exon~7) and c.*239 (exon~8), positions in HGVS coding notation: c.840 is base 840 of the coding sequence, c.*239 (as in Berzal-Serrano et al.~\cite{berzal2026}) the 239th base after the stop codon counted along the spliced transcript, in exon~8 (exon~7 ends at c.*3, three bases past the stop codon), and an intronic position such as c.*3+80 lies 80 bases into intron~7 after that last base of exon~7: SMN1, SMN2, the hybrids h12 (SMN1's base at c.840, SMN2's at c.*239) and h21 (the
@@ -276,9 +279,9 @@ Each arm is one of two types, decided by Xd (C1 and T1 carry it, C0 and T0 do no
 
 Xi$'$ and X split \emph{NAIP}. The gene spans the end of the core: on every C0 arm (\elNaipWholeCZero{} of \elCZero) a whole \emph{NAIP} crosses it and ends a median \elNaipPast~kb beyond. On \elNaipSplit{} of the \elCOne{} C1 arms the gene is cut there: a 3$^\prime$ part ends at the end of the core, and a 5$^\prime$ part lies beyond X, at the next copy of the core's end, next to E. Both cuts fall at exon junctions of the \emph{NAIP} transcript \nxTx{}, and the 5$^\prime$ part ends at codon \nxFiveCodon{} of \nxCodons, so it holds the first two of the protein's three BIR (baculovirus IAP repeat) domains and part of the third (Supplementary Section~\ref{sec:palindrome}). Per window, \elNaipTwoWholeCZero{} of the \elCZero{} haplotypes with a C0 arm have two whole \emph{NAIP} genes; \elNaipOneWholeCOne{} of the \elCOne{} with a C1 arm have one.
 
-S is one element by sequence too, and comes in two variants: the S of X on the cenSMN arm matches the same haplotype's axis S (\sCenSa{} of \sCenAll; median \sSaMed{} differences per kb), while the S on the telSMN arm differs from it by a median \sStMed{} per kb (\sTelSt{} of \sTelAll{} compared; Supplementary Section~\ref{sec:palindrome}).
+S is one element by sequence too, and comes in two variants: the S of X on the cenSMN arm matches the same haplotype's axis S (\sCenSa{} of the \sCenAll{} S copies on the cenSMN arms of the \sCenHaps{} C1 haplotypes that carry S, \sCenMore{} of which carry more than one; median \sSaMed{} differences per kb), while the S on the telSMN arm differs from it by a median \sStMed{} per kb (\sTelSt{} of \sTelAll{} compared; Supplementary Section~\ref{sec:palindrome}).
 
-The SMN copy's distance from the axis rises with the number of units in a tandem array inside the core, of $\sim$\elInnerUnit-kb units (Spearman \elRhotel{} on the telSMN arm, \elRhocen{} on the cenSMN arm), and copies lie further out on T1 arms (median \elCopyDTOne{} against \elCopyDTZero~kb) and on C0 arms (\elCopyDCZero{} against \elCopyDCOne~kb). Campbell et al.\ saw differences of up to several hundred kilobases here by pulsed-field gels and proposed a tandem ``midisatellite'' array as their cause~\cite{campbell1997}; on the assemblies the arms differ by X and by the copy numbers of $\sim$20-kb tandem arrays at three places: inside the core, between Xi$'$ and Xi on C1 cenSMN arms, and between Xi$'$ and Xi on the telSMN arm (Supplementary Section~\ref{sec:palindrome}).
+The SMN copy's distance from the axis rises with the number of units in a tandem array inside the core, of $\sim$\elInnerUnit-kb units (Spearman \elRhotel{} on the telSMN arm, \elRhocen{} on the cenSMN arm), and copies lie further out on T1 arms (median \elCopyDTOne{} against \elCopyDTZero~kb) and on C0 arms (\elCopyDCZero{} against \elCopyDCOne~kb). Campbell et al.\ saw differences of up to several hundred kilobases here by pulsed-field gels and proposed a ``midisatellite'' repeat array as their possible cause~\cite{campbell1997}; on the assemblies the arms differ by X and by the copy numbers of $\sim$20-kb tandem arrays at three places: inside the core, between Xi$'$ and Xi on C1 cenSMN arms, and between Xi$'$ and Xi on the telSMN arm (Supplementary Section~\ref{sec:palindrome}).
 
 The arm types go with lineage and ancestry. C0 arms are common in AFR haplotypes (\elCZeroAfr{} of \elAfrHaps) and
 rare elsewhere (\elCZeroNonAfr{} of \elNonAfrHaps). A B1 copy at cenSMN sits on a C0 arm on \elBoneCZero{} of
@@ -512,11 +515,14 @@ both have their type's commonest layout, the two-copy ``2-~1+'' haplotype of for
 haplotype of form C0|T1 (b) nearest the medians of arm length and mirror difference.
 
 \section*{Availability, contributions and use of AI}
-Code, result tables and this document's sources are in the project repository, \url{https://github.com/Diploid-Genomics-Inc/smn-repeat-structure}. All PANGEA steps (\texttt{pangea} and \texttt{agc-rs}) used version 0.27.0 (build 56818da6); a macOS (Apple silicon) binary of this version will be released with the repository [placeholder: binary release URL and SHA-256]. The HPRC release-2
-assemblies are public; the list of the contigs used, with their GenBank accessions and the window taken from each (\texttt{data/hprc\_r2\_contigs\_used.tsv}), is available in the same repository. \textbf{Contributions.} C.S.C.: conceptualization, directing the computation and experiments, choosing the research
-direction, reading and revision. PANGEA Strata (Research Intelligence Development Environment): managing and recording the research process
-with the LLM, and tracking the artifacts for verification and validation. Claude (Opus 5.5, Anthropic): LLM; drafting,
-coding for the analysis and diagrams, testing, and advice on analysis approaches.
+Code, result tables and this document's sources are in the project repository, \url{https://github.com/cschin/smn-repeat-structure}. For reproducibility, one script, \texttt{scripts/run\_all.sh}, runs every analysis step in order and regenerates all result tables, figures and the numbers stated in this document (written to \texttt{note/numbers.tex} and checked by assertions) from the original data: the \wfN{} assembly windows taken from the HPRC release-2 assemblies (listed below) and the GRCh38 reference. The PDF is then built from the \LaTeX{} sources. All PANGEA steps (\texttt{pangea} and \texttt{agc-rs}) used version 0.27.0 (build 56818da6); a macOS (Apple silicon) binary of this version will be released with the repository [placeholder: binary release URL and SHA-256]. The HPRC release-2
+assemblies are public; the list of the contigs used, with their GenBank accessions and the window taken from each (\texttt{data/hprc\_r2\_contigs\_used.tsv}), is available in the same repository.
+
+\textbf{Author contributions (CRediT).} C.S.C.: Conceptualization, Methodology, Software, Validation, Visualization, Writing --- review \& editing.
+
+\textbf{Use of AI.} The author used Claude (Opus 5.5, Anthropic), a large language model, for drafting the text, writing the code for the analysis and the diagrams, testing that code, and advice on analysis approaches. PGR-TK, the predecessor of PANGEA, was written by the author without AI; PANGEA's improvements and extensions were developed with Claude Code to the author's design. The work with the model ran in PANGEA Strata (Research Intelligence Development Environment), which the author develops with AI so that large language models can be used as research tools under the researcher's control and with reproducible results. It recorded the research process with the model and tracked the artifacts for verification and validation. Every number stated in this document is computed by the repository's scripts and checked by assertions (see above). As tools, none of them is listed as a contributor. The author reviewed and revised the content and takes full responsibility for this manuscript.
+
+\textbf{Competing interests.} C.S.C. is an employee of Diploid Genomics Inc., which develops PANGEA and PANGEA Strata.
 
 \input{references}
 

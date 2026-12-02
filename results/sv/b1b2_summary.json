@@ -1,0 +1,133 @@
+{
+ "n": {
+  "SMN2": 318,
+  "A": 405,
+  "B2": 42,
+  "B1": 73,
+  "B-": 2
+ },
+ "columns": 96,
+ "columns_clean": 37,
+ "columns_clean_snv": 18,
+ "columns_clean_indel": 19,
+ "events": 63,
+ "events_clean": 30,
+ "events_clean_by_kind": {
+  "SNV": 18,
+  "indel": 12
+ },
+ "clean_hp_flag": 15,
+ "clean_shift_only": 0,
+ "clean_robust": 15,
+ "clean_robust_by_kind": {
+  "SNV": 13,
+  "indel": 2
+ },
+ "clean_by_feature": {
+  "intron 1": 15,
+  "intron 6": 7,
+  "downstream flank": 3,
+  "intron 5": 2,
+  "upstream flank": 1,
+  "intron 2a": 1,
+  "intron 4": 1
+ },
+ "clean_A_shares": {
+  "B1": 17,
+  "B2": 13
+ },
+ "clean_SMN2_shares": {
+  "B1": 18,
+  "B2": 12
+ },
+ "Bminus": {
+  "Bminus1": {
+   "B1": 14,
+   "B2": 14,
+   "other": 2
+  },
+  "Bminus2": {
+   "B2": 15,
+   "B1": 14,
+   "other": 1
+  }
+ },
+ "Bminus_tips": [
+  "c0382",
+  "c0471"
+ ],
+ "apes_closer": {
+  "chimp": {
+   "B1": 16,
+   "B2": 8,
+   "?": 4,
+   "tie": 2
+  },
+  "bonobo": {
+   "B1": 16,
+   "B2": 10,
+   "?": 3,
+   "tie": 1
+  },
+  "gorilla": {
+   "B1": 13,
+   "B2": 12,
+   "tie": 4,
+   "?": 1
+  },
+  "orangutan": {
+   "B1": 13,
+   "B2": 9,
+   "?": 6,
+   "tie": 2
+  }
+ },
+ "clean_polarised": 30,
+ "Bminus1_vs_A": {
+  "older": 24,
+  "derived": 4,
+  "other": 2
+ },
+ "Bminus2_vs_A": {
+  "older": 26,
+  "derived": 3,
+  "other": 1
+ },
+ "apes_vs_A": {
+  "chimp": {
+   "older": 17,
+   "derived": 7,
+   "tie_or_unread": 6
+  },
+  "bonobo": {
+   "older": 19,
+   "derived": 7,
+   "tie_or_unread": 4
+  },
+  "gorilla": {
+   "older": 20,
+   "derived": 5,
+   "tie_or_unread": 5
+  },
+  "orangutan": {
+   "older": 12,
+   "derived": 10,
+   "tie_or_unread": 8
+  }
+ },
+ "robust_polarised": 15,
+ "Bminus1_vs_A_robust": {
+  "older": 15,
+  "derived": 0,
+  "other": 0
+ },
+ "Bminus2_vs_A_robust": {
+  "older": 15,
+  "derived": 0,
+  "other": 0
+ },
+ "derived_on_robust": {
+  "on_B1": 6,
+  "on_B2": 9
+ }
+}
