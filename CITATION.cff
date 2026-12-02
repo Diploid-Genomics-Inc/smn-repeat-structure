@@ -6,8 +6,8 @@ authors:
     given-names: Chen-Shan
     affiliation: "Diploid Genomics Inc."
 type: software
-repository-code: "https://github.com/cschin/smn-repeat-structure"
-url: "https://cschin.github.io/smn-repeat-structure/"
+repository-code: "https://github.com/Diploid-Genomics-Inc/smn-repeat-structure"
+url: "https://diploid-genomics-inc.github.io/smn-repeat-structure/"
 license:
   - MIT
   - CC-BY-NC-4.0
