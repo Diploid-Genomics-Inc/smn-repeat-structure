@@ -1,8 +1,9 @@
 # The SMN region's large-scale repeat structure against the SMN gene sequence (HPRC release 2)
 
 **[Interactive companion page](https://diploid-genomics-inc.github.io/smn-repeat-structure/)** ·
-**[Manuscript (PDF)](note/note.pdf)** · [What the study found](#what-the-study-found) · [Context](#context) ·
-[About this release](#about-this-release)
+**[Manuscript (PDF)](note/note.pdf)** ·
+[Methods note: choosing the bundle scale](https://diploid-genomics-inc.github.io/smn-repeat-structure/bundle_scale.html)
+· [What the study found](#what-the-study-found) · [Context](#context) · [About this release](#about-this-release)
 
 In this repository I share a study of the SMN region, the locus behind spinal muscular atrophy, with the code, the
 result tables and the figures behind its manuscript, *SMN1 lineages on a mirrored repeat* (`note/note.pdf`, built
@@ -123,8 +124,12 @@ results on trust, and can rerun them, check them, and see how each one was reach
   lets readers explore the main results for themselves, which makes the technical detail of the manuscript easier to
   follow; the screen recordings above show the region as it is explored.
 - **Collaboration.** Anyone can point out an error, ask a question or propose a change through the repository's
-  [issues](https://github.com/Diploid-Genomics-Inc/smn-repeat-structure/issues), or build on the code and the data; every change
-  stays on record. I welcome corrections and collaborations.
+  [issues](https://github.com/Diploid-Genomics-Inc/smn-repeat-structure/issues), or build on the code and the data;
+  every change stays on record. For example, a reader asked how the study's bundle settings were chosen
+  ([issue #1](https://github.com/Diploid-Genomics-Inc/smn-repeat-structure/issues/1)); the answer is a methods note
+  with figures to explore,
+  [Choosing the scale of a principal bundle decomposition](https://diploid-genomics-inc.github.io/smn-repeat-structure/bundle_scale.html).
+  I welcome corrections and collaborations.
 
 **Limitations and work in progress.** Like any study, this one has limitations, and I set them out in the
 manuscript's Limitations section. I am also continuing the work: a more rigorous manuscript and further analysis are
@@ -170,7 +175,8 @@ I release them here, in the open, for that community to read and test.
 | `data/refs/`, `data/refs_seq/`, `data/outgroup/` | reference records and great-ape sequences fetched from NCBI |
 | `data/hprc_r2_contigs_used.tsv` | every contig the study read, with its GenBank accession and the window taken from it |
 | `data/SOURCES.md` | where each input came from, and the tool versions used |
-| `docs/` | the interactive companion page (`index.html`, served by GitHub Pages) and, in `docs/media/`, the screen recordings and their poster images |
+| `docs/` | the interactive companion page (`index.html`, served by GitHub Pages), the methods note on choosing the bundle scale (`bundle_scale.html`) and, in `docs/media/`, the screen recordings and their poster images |
+| `explore/bundle_scale/out/sweep.tsv` | the five decomposition runs compared in `docs/bundle_scale.html`: their counts, run times and commands |
 | `LICENSE` | the two licenses: MIT for the code; CC BY-NC 4.0 for the manuscript, figures, result tables and data |
 | `THIRD_PARTY_NOTICES.md` | the third-party material in the package (NCBI records and sequence, values transcribed from published articles) and its terms |
 | `CITATION.cff` | how to cite the work; GitHub shows it as "Cite this repository" |
@@ -232,7 +238,7 @@ exactly therefore needs the copy FASTAs of the source study; everything downstre
 | `data/outgroup/regions/`, `data/outgroup/regions_hap2/` | ~61 MB | the 5-18 Mb NCBI stretches around each ape's SMN gene, read by steps `14`, `15` and `35`; re-fetch from NCBI with the accession and coordinates in each file name |
 | `papers/supp/chen2023/mmc2.xlsx` | | Chen et al. 2023 supplementary Table S6, read by step `11`; download it from the article (PMC9943720) and put it at that path |
 | publishers' PDFs of the cited papers | | subscription copies; obtain from the publisher |
-| the project's working notes, slides, exploration folders and the parked side note | | internal to the study, not part of the manuscript |
+| the project's working notes, slides, exploration folders (apart from the sweep table above) and the parked side note | | internal to the study, not part of the manuscript |
 
 ## Environment
 

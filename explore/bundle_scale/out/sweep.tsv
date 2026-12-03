@@ -1,0 +1,6 @@
+name	source	windows	segments	bundle_ids	repeat_units	seconds	cmd
+S4238	manuscript	440	36211	25	2444		# cmd: pangea cohort bundle decomp -f data/derived/windows/all_windows.fa -o data/derived/decomp/smn -w 48 -k 55 -r 4 --min-span 16 --min-cov 0 --min-branch-size 29 --bundle-length-cutoff 4238 --bundle-merge-distance 4238
+fine	manuscript	440	49757	47	2578		# cmd: pangea cohort bundle decomp -f data/derived/windows/smn_windows.fa -o results/bundles/smn -w 48 -r 4 --bundle-length-cutoff 2500 --bundle-merge-distance 10000
+S1000	sweep	440	116949	108	2616	22.7	# cmd: pangea cohort bundle decomp -f data/derived/windows/all_windows.fa -o data/derived/bundle_scale/S1000 -w 48 -k 55 -r 4 --min-span 16 --min-cov 0 --min-branch-size 7 --bundle-length-cutoff 1000 --bundle-merge-distance 1000
+S10000	sweep	440	16985	16	1505	22.3	# cmd: pangea cohort bundle decomp -f data/derived/windows/all_windows.fa -o data/derived/bundle_scale/S10000 -w 48 -k 55 -r 4 --min-span 16 --min-cov 0 --min-branch-size 68 --bundle-length-cutoff 10000 --bundle-merge-distance 10000
+S25000	sweep	440	9377	9	1816	22.8	# cmd: pangea cohort bundle decomp -f data/derived/windows/all_windows.fa -o data/derived/bundle_scale/S25000 -w 48 -k 55 -r 4 --min-span 16 --min-cov 0 --min-branch-size 171 --bundle-length-cutoff 25000 --bundle-merge-distance 25000
