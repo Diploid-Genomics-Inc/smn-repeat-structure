@@ -141,6 +141,8 @@ data to the results, so such an error can be traced to where it entered and chec
 Within those limits, I believe the results are not trivial and are of interest to the wider scientific community, so
 I release them here, in the open, for that community to read and test.
 
+— Chen-Shan Chin / Jason Chin
+
 ## License and citation
 
 - Repository: https://github.com/Diploid-Genomics-Inc/smn-repeat-structure
