@@ -152,6 +152,9 @@ I release them here, in the open, for that community to read and test.
   the SMN gene sequence in 438 assembled human haplotypes.* Manuscript, not peer reviewed.
   https://github.com/Diploid-Genomics-Inc/smn-repeat-structure. There is no preprint DOI (see
   [About this release](#about-this-release)).
+- Citation file: [CITATION.cff](https://github.com/Diploid-Genomics-Inc/smn-repeat-structure/blob/main/CITATION.cff)
+  gives the citation in a standard, machine-readable form; on the repository page, GitHub offers it in APA and BibTeX
+  under "Cite this repository".
 
 ## Layout
 
