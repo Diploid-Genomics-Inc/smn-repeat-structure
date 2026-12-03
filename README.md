@@ -42,7 +42,7 @@ The manuscript gives the evidence and its limits; the
 
 ## Context
 
-Our mission at Diploid Genomics Inc.:
+Our mission at [Diploid Genomics Inc.](https://diploidgenomics.com/):
 
 > **The future of precision medicine**
 >
